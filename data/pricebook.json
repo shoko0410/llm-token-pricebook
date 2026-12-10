@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:34:06.224Z",
+  "updatedAt": "2026-12-10T14:32:11.088Z",
   "source": "OpenRouter public model pricing API",
   "rows": [
     {
@@ -33394,6 +33394,306 @@
     },
     {
       "date": "2026-12-09",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.1 Terra (batch)",
+      "segment": "Closed",
+      "input": 0.5,
+      "output": 2.5,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "google",
+      "model": "Google: Nano Banana 3",
+      "segment": "Closed",
+      "input": 1.5,
+      "output": 7.5,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "qwen",
+      "model": "Qwen: Qwen4 35B A3B",
+      "segment": "Open",
+      "input": 0.024,
+      "output": 0.144,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "qwen",
+      "model": "Qwen: Qwen4 35B A3B (TEE)",
+      "segment": "Open",
+      "input": 0.039,
+      "output": 0.29,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "google",
+      "model": "Google: Gemini 4 Neon",
+      "segment": "Closed",
+      "input": 3,
+      "output": 15,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "google",
+      "model": "Google: Gemini 4 Neon (batch)",
+      "segment": "Closed",
+      "input": 1.5,
+      "output": 7.5,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.2 Astra Pro",
+      "segment": "Closed",
+      "input": 8,
+      "output": 40,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.2 Astra Pro (batch)",
+      "segment": "Closed",
+      "input": 4,
+      "output": 20,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.2 Astra",
+      "segment": "Closed",
+      "input": 8,
+      "output": 40,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.2 Astra (batch)",
+      "segment": "Closed",
+      "input": 4,
+      "output": 20,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.2 Sol Pro",
+      "segment": "Closed",
+      "input": 2,
+      "output": 10,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.2 Sol Pro (batch)",
+      "segment": "Closed",
+      "input": 1,
+      "output": 5,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.2 Sol",
+      "segment": "Closed",
+      "input": 2,
+      "output": 10,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.2 Sol (batch)",
+      "segment": "Closed",
+      "input": 1,
+      "output": 5,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "qwen",
+      "model": "Qwen: Qwen4 Max",
+      "segment": "Open",
+      "input": 1.425,
+      "output": 4.275,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "google",
+      "model": "Google: Gemini 4 Hydrogen",
+      "segment": "Closed",
+      "input": 1.5,
+      "output": 7.5,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "google",
+      "model": "Google: Gemini 4 Hydrogen (batch)",
+      "segment": "Closed",
+      "input": 0.75,
+      "output": 3.75,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "google",
+      "model": "Google: Gemini 4 Carbon",
+      "segment": "Closed",
+      "input": 4,
+      "output": 20,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "google",
+      "model": "Google: Gemini 4 Carbon (batch)",
+      "segment": "Closed",
+      "input": 2,
+      "output": 10,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "anthropic",
+      "model": "Anthropic: Claude Fable 5.2",
+      "segment": "Closed",
+      "input": 8,
+      "output": 40,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "anthropic",
+      "model": "Anthropic: Claude Fable 5.2 (batch)",
+      "segment": "Closed",
+      "input": 4,
+      "output": 20,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "anthropic",
+      "model": "Anthropic: Claude Mythos 5.2",
+      "segment": "Closed",
+      "input": 8,
+      "output": 40,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "google",
+      "model": "Google: Gemini Omni 1.2 Flash",
+      "segment": "Closed",
+      "input": 1.5,
+      "output": 9,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "google",
+      "model": "Google: Gemini Omni 1.1 Flash",
+      "segment": "Closed",
+      "input": 1.5,
+      "output": 9,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "openai",
+      "model": "OpenAI: GPT-5.6 Cyber",
+      "segment": "Closed",
+      "input": 12.5,
+      "output": 75,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "anthropic",
+      "model": "Anthropic: Claude Mythos 5",
+      "segment": "Closed",
+      "input": 10,
+      "output": 50,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "anthropic",
+      "model": "Anthropic: Claude Mythos 5.1",
+      "segment": "Closed",
+      "input": 10,
+      "output": 50,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.1 Terra Pro",
+      "segment": "Closed",
+      "input": 1,
+      "output": 5,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.1 Terra Pro (batch)",
+      "segment": "Closed",
+      "input": 0.5,
+      "output": 2.5,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.1 Terra",
+      "segment": "Closed",
+      "input": 1,
+      "output": 5,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-10",
       "provider": "openai",
       "model": "OpenAI: GPT-6.1 Terra (batch)",
       "segment": "Closed",
