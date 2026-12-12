@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:15:57.731Z",
+  "updatedAt": "2026-12-12T14:52:35.869Z",
   "source": "OpenRouter public model pricing API",
   "rows": [
     {
@@ -33704,6 +33704,26 @@
     },
     {
       "date": "2026-12-12",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.3 Astra",
+      "segment": "Closed",
+      "input": 8,
+      "output": 40,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-12",
+      "provider": "openai",
+      "model": "OpenAI: GPT-6.3 Astra (batch)",
+      "segment": "Closed",
+      "input": 4,
+      "output": 20,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-12",
       "provider": "google",
       "model": "Google: Nano Banana 3",
       "segment": "Closed",
@@ -33976,26 +33996,6 @@
       "date": "2026-12-12",
       "provider": "openai",
       "model": "OpenAI: GPT-6.1 Terra Pro (batch)",
-      "segment": "Closed",
-      "input": 0.5,
-      "output": 2.5,
-      "outputMix": 0.25,
-      "usage": 1
-    },
-    {
-      "date": "2026-12-12",
-      "provider": "openai",
-      "model": "OpenAI: GPT-6.1 Terra",
-      "segment": "Closed",
-      "input": 1,
-      "output": 5,
-      "outputMix": 0.25,
-      "usage": 1
-    },
-    {
-      "date": "2026-12-12",
-      "provider": "openai",
-      "model": "OpenAI: GPT-6.1 Terra (batch)",
       "segment": "Closed",
       "input": 0.5,
       "output": 2.5,
