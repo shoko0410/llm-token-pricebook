@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:36:19.371Z",
+  "updatedAt": "2026-12-16T11:46:40.499Z",
   "source": "OpenRouter public model pricing API",
   "rows": [
     {
@@ -34604,6 +34604,16 @@
     },
     {
       "date": "2026-12-16",
+      "provider": "qwen",
+      "model": "Qwen: Qwen3.8 Flash Next",
+      "segment": "Open",
+      "input": 0.15,
+      "output": 0.5,
+      "outputMix": 0.25,
+      "usage": 1
+    },
+    {
+      "date": "2026-12-16",
       "provider": "deepseek",
       "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "segment": "Open",
@@ -34886,16 +34896,6 @@
       "date": "2026-12-16",
       "provider": "anthropic",
       "model": "Anthropic: Claude Mythos 5",
-      "segment": "Closed",
-      "input": 10,
-      "output": 50,
-      "outputMix": 0.25,
-      "usage": 1
-    },
-    {
-      "date": "2026-12-16",
-      "provider": "anthropic",
-      "model": "Anthropic: Claude Mythos 5.1",
       "segment": "Closed",
       "input": 10,
       "output": 50,
